@@ -7,11 +7,23 @@ var CupsConesReachable = false
 var Restockable = false
 var Orderable = false
 var Scoopable = false
+var HasScoop = false
+var HasCone = false
+var canDeliverOrder = false
 const SPEED = 10000.0
 
 func _ready() -> void:
 	if Globalvar.savedposition:
 		position = Globalvar.savedposition
+	Globalvar.takingOrder = false
+	Globalvar.deliveringOrder = false
+	if Globalvar.ScoopedFlavor != "None":
+		HasScoop = true
+	if Globalvar.Cone != "None":
+		HasCone = true
+	if Globalvar.DesiredFlavorInt == 0 and Globalvar.DesiredConeInt == 0:
+		Globalvar.DesiredFlavorInt = randi_range(1,24)
+		Globalvar.DesiredConeInt = randi_range(1,6)
 
 func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("move_up"):
@@ -30,6 +42,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _process(delta: float) -> void:
+	if HasScoop and HasCone: canDeliverOrder = true
 	if Input.is_action_just_pressed("Interact") and Scoopable and Cab1Scoopable:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://scoop_1.tscn")
@@ -42,23 +55,28 @@ func _process(delta: float) -> void:
 	elif Input.is_action_just_pressed("Interact") and Scoopable and CupsConesReachable:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://cups_cones.tscn")
-	else: pass
-	if Input.is_action_pressed("move_up"):
-		rotation_degrees = 0
-	if Input.is_action_pressed("move_right"):
-		rotation_degrees = 90
-	if Input.is_action_pressed("move_down"):
-		rotation_degrees = 180
-	if Input.is_action_pressed("move_left"):
-		rotation_degrees = 270
+	elif Input.is_action_just_pressed("Interact") and Scoopable and Orderable:
+		if canDeliverOrder:
+			Globalvar.deliveringOrder = true
+		else:
+			Globalvar.takingOrder = true
 	if Input.is_action_pressed("move_up") and Input.is_action_pressed("move_right"):
 		rotation_degrees = 45
-	if Input.is_action_pressed("move_up") and Input.is_action_pressed("move_left"):
+	elif Input.is_action_pressed("move_up") and Input.is_action_pressed("move_left"):
 		rotation_degrees = 315
-	if Input.is_action_pressed("move_down") and Input.is_action_pressed("move_right"):
+	elif Input.is_action_pressed("move_down") and Input.is_action_pressed("move_right"):
 		rotation_degrees = 135
-	if Input.is_action_pressed("move_down") and Input.is_action_pressed("move_left"):
+	elif Input.is_action_pressed("move_down") and Input.is_action_pressed("move_left"):
 		rotation_degrees = 225
+	elif Input.is_action_pressed("move_up"):
+		rotation_degrees = 0
+	elif Input.is_action_pressed("move_right"):
+		rotation_degrees = 90
+	elif Input.is_action_pressed("move_down"):
+		rotation_degrees = 180
+	elif Input.is_action_pressed("move_left"):
+		rotation_degrees = 270
+	else: pass
 	
 
 func _on_scoop_cabinet_1_body_entered(body: player) -> void:
@@ -117,6 +135,7 @@ func _on_order_area_body_entered(body: player) -> void:
 func _on_order_area_body_exited(body: player) -> void:
 	print("No longer orderable.")
 	Orderable = false
+	Globalvar.deliveringOrder = false
 	$Instructions.text = ""
 
 func _on_exhaustion_timeout() -> void:

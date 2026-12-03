@@ -15,6 +15,7 @@ func _process(delta: float) -> void:
 		Globalvar.hasSm = false
 		Globalvar.hasMed = false
 		Globalvar.hasLg = true
+		Globalvar.Cone = "a Large Cup"
 		get_tree().change_scene_to_file("res://main_game.tscn")
 
 

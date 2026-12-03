@@ -42,6 +42,7 @@
 [ext_resource type="Texture2D" uid="uid://eo7vb0gn0eyw" path="res://Assets/BINGscoop-32x.png" id="40_5ngum"]
 [ext_resource type="Texture2D" uid="uid://8chp5d050xo" path="res://Assets/UBEscoop-32x.png" id="41_md87r"]
 [ext_resource type="Script" uid="uid://wk7wgmtd58le" path="res://flavor_display.gd" id="42_047cl"]
+[ext_resource type="Script" uid="uid://ca2kaaqsexmqv" path="res://customer.gd" id="43_3cqky"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0fbbt"]
 animations = [{
@@ -190,6 +191,40 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_mxyc4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_5fp36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_3cqky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_31kh4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ra47l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_b25i7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_wgrv0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mxyc4"]
+bg_color = Color(0.6, 0.6, 0.6, 0.59607846)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0.39841202, 0.39841217, 0.3984118, 1)
+
 [node name="MainGame" type="Node2D" unique_id=1453307233]
 
 [node name="BG" type="Sprite2D" parent="." unique_id=1110683324]
@@ -318,6 +353,21 @@ position = Vector2(50, 780)
 scale = Vector2(0.15, 0.15)
 sprite_frames = SubResource("SpriteFrames_02kkc")
 script = ExtResource("42_047cl")
+
+[node name="Customer" type="AnimatedSprite2D" parent="." unique_id=1307471328]
+position = Vector2(1082, 600)
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_mxyc4")
+script = ExtResource("43_3cqky")
+
+[node name="Dialog" type="RichTextLabel" parent="Customer" unique_id=1798050069]
+visible = false
+offset_left = -5155.0
+offset_top = 1139.9999
+offset_right = 2084.9995
+offset_bottom = 1709.9999
+theme_override_font_sizes/normal_font_size = 180
+theme_override_styles/normal = SubResource("StyleBoxFlat_mxyc4")
 
 [connection signal="timeout" from="PlayerCharacter/Exhaustion" to="PlayerCharacter" method="_on_exhaustion_timeout"]
 [connection signal="body_entered" from="ScoopCabinet1" to="PlayerCharacter" method="_on_scoop_cabinet_1_body_entered"]

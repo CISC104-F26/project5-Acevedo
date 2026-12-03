@@ -1,6 +1,12 @@
 extends Node
 
 var savedposition
+var DesiredFlavorInt = 0
+var DesiredConeInt = 0
+var ScoopedFlavor = "None"
+var Cone = "None"
+var takingOrder = false
+var deliveringOrder = false
 var scoopingVAN = false
 var scoopingCHOC = false
 var scoopingFLUFF = false

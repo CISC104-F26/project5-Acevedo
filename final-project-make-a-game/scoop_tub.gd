@@ -4,6 +4,7 @@ var hardness = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Globalvar.ScoopedFlavor = "None"
 	if Globalvar.scoopingVAN:
 		frame = 0
 		$ScoopProgress.texture_progress = preload("res://Assets/VANprog-32x.png")
@@ -111,52 +112,76 @@ func _process(delta: float) -> void:
 	if hardness <= 0:
 		if Globalvar.scoopingVAN:
 			Globalvar.scoopedVAN = true
+			Globalvar.ScoopedFlavor = "Vanilla"
 		elif Globalvar.scoopingCHOC:
 			Globalvar.scoopedCHOC = true
+			Globalvar.ScoopedFlavor = "Chocolate"
 		elif Globalvar.scoopingFLUFF:
 			Globalvar.scoopedFLUFF = true
+			Globalvar.ScoopedFlavor = "Holy Fluffernutter"
 		elif Globalvar.scoopingRC:
 			Globalvar.scoopedRC = true
+			Globalvar.ScoopedFlavor = "Raspberry Cheesecake"
 		elif Globalvar.scoopingMUD:
 			Globalvar.scoopedMUD = true
+			Globalvar.ScoopedFlavor = "Delaware River Mud Pie"
 		elif Globalvar.scoopingBHT:
 			Globalvar.scoopedBHT = true
+			Globalvar.ScoopedFlavor = "Blue Hen Tracks"
 		elif Globalvar.scoopingNINE:
 			Globalvar.scoopedNINE = true
+			Globalvar.ScoopedFlavor = "1923"
 		elif Globalvar.scoopingPCL:
 			Globalvar.scoopedPCL = true
+			Globalvar.ScoopedFlavor = "Peanut Cocoa Loco"
 		elif Globalvar.scoopingGMA:
 			Globalvar.scoopedGMA = true
+			Globalvar.ScoopedFlavor = "Grandma's Gone Coconuts"
 		elif Globalvar.scoopingMCC:
 			Globalvar.scoopedMCC = true
+			Globalvar.ScoopedFlavor = "Mint Chocolate Chip"
 		elif Globalvar.scoopingMNC:
 			Globalvar.scoopedMNC = true
+			Globalvar.ScoopedFlavor = "Mint & Cookies"
 		elif Globalvar.scoopingPGT:
 			Globalvar.scoopedPGT = true
+			Globalvar.ScoopedFlavor = "Peach Green Tea"
 		elif Globalvar.scoopingAN:
 			Globalvar.scoopedAN = true
+			Globalvar.ScoopedFlavor = "All Nighter"
 		elif Globalvar.scoopingCNC:
 			Globalvar.scoopedCNC = true
+			Globalvar.ScoopedFlavor = "Cookies & Cream"
 		elif Globalvar.scoopingNOM:
 			Globalvar.scoopedNOM = true
+			Globalvar.ScoopedFlavor = "Nom Nom Nom"
 		elif Globalvar.scoopingTONA:
 			Globalvar.scoopedTONA = true
+			Globalvar.ScoopedFlavor = "Tona Toffee"
 		elif Globalvar.scoopingCDD:
 			Globalvar.scoopedCDD = true
+			Globalvar.ScoopedFlavor = "Cookie Dough Dynamite"
 		elif Globalvar.scoopingPEACH:
 			Globalvar.scoopedPEACH = true
+			Globalvar.ScoopedFlavor = "Peach"
 		elif Globalvar.scoopingBR:
 			Globalvar.scoopedBR = true
+			Globalvar.ScoopedFlavor = "Black Raspberry"
 		elif Globalvar.scoopingSTRAW:
 			Globalvar.scoopedSTRAW = true
+			Globalvar.ScoopedFlavor = "Strawberry"
 		elif Globalvar.scoopingCOFFEE:
 			Globalvar.scoopedCOFFEE = true
+			Globalvar.ScoopedFlavor = "Coffee"
 		elif Globalvar.scoopingBP:
 			Globalvar.scoopedBP = true
+			Globalvar.ScoopedFlavor = "Butter Pecan"
 		elif Globalvar.scoopingBING:
 			Globalvar.scoopedBING = true
+			Globalvar.ScoopedFlavor = "Blissful Bing Cherry"
 		elif Globalvar.scoopingUBE:
 			Globalvar.scoopedUBE = true
+			Globalvar.ScoopedFlavor = "U-Be-Be-Baby"
 		else: pass
 		Globalvar.scoopingVAN = false
 		Globalvar.scoopingCHOC = false

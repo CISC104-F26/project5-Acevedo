@@ -27,6 +27,10 @@ window/size/viewport_height=945
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[editor]
+
+movie_writer/movie_file="C:/Users/Stella/OneDrive/Documents/Game Dev/Godot Projects/project5-Acevedo/final-project-make-a-game/demo_1.avi"
+
 [input]
 
 move_up={

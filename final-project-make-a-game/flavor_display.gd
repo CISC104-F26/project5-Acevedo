@@ -3,76 +3,76 @@ extends AnimatedSprite2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if Globalvar.scoopedVAN:
+	if Globalvar.ScoopedFlavor == "Vanilla":
 		frame = 0
 		visible = true
-	elif Globalvar.scoopedCHOC:
+	elif Globalvar.ScoopedFlavor == "Chocolate":
 		frame = 1
 		visible = true
-	elif Globalvar.scoopedFLUFF:
+	elif Globalvar.ScoopedFlavor == "Holy Fluffernutter":
 		frame = 2
 		visible = true
-	elif Globalvar.scoopedRC:
+	elif Globalvar.ScoopedFlavor == "Raspberry Cheesecake":
 		frame = 3
 		visible = true
-	elif Globalvar.scoopedMUD:
+	elif Globalvar.ScoopedFlavor == "Delaware River Mud Pie":
 		frame = 4
 		visible = true
-	elif Globalvar.scoopedBHT:
+	elif Globalvar.ScoopedFlavor == "Blue Hen Tracks":
 		frame = 5
 		visible = true
-	elif Globalvar.scoopedNINE:
+	elif Globalvar.ScoopedFlavor == "1923":
 		frame = 6
 		visible = true
-	elif Globalvar.scoopedPCL:
+	elif Globalvar.ScoopedFlavor == "Peanut Cocoa Loco":
 		frame = 7
 		visible = true
-	elif Globalvar.scoopedGMA:
+	elif Globalvar.ScoopedFlavor == "Grandma's Gone Coconuts":
 		frame = 8
 		visible = true
-	elif Globalvar.scoopedMCC:
+	elif Globalvar.ScoopedFlavor == "Mint Chocolate Chip":
 		frame = 9
 		visible = true
-	elif Globalvar.scoopedMNC:
+	elif Globalvar.ScoopedFlavor == "Mint & Cookies":
 		frame = 10
 		visible = true
-	elif Globalvar.scoopedPGT:
+	elif Globalvar.ScoopedFlavor == "Peach Green Tea":
 		frame = 11
 		visible = true
-	elif Globalvar.scoopedAN:
+	elif Globalvar.ScoopedFlavor == "All Nighter":
 		frame = 12
 		visible = true
-	elif Globalvar.scoopedCNC:
+	elif Globalvar.ScoopedFlavor == "Cookies & Cream":
 		frame = 13
 		visible = true
-	elif Globalvar.scoopedNOM:
+	elif Globalvar.ScoopedFlavor == "Nom Nom Nom":
 		frame = 14
 		visible = true
-	elif Globalvar.scoopedTONA:
+	elif Globalvar.ScoopedFlavor == "Tona Toffee":
 		frame = 15
 		visible = true
-	elif Globalvar.scoopedCDD:
+	elif Globalvar.ScoopedFlavor == "Cookie Dough Dynamite":
 		frame = 16
 		visible = true
-	elif Globalvar.scoopedPEACH:
+	elif Globalvar.ScoopedFlavor == "Peach":
 		frame = 17
 		visible = true
-	elif Globalvar.scoopedBR:
+	elif Globalvar.ScoopedFlavor == "Black Raspberry":
 		frame = 18
 		visible = true
-	elif Globalvar.scoopedSTRAW:
+	elif Globalvar.ScoopedFlavor == "Strawberry":
 		frame = 19
 		visible = true
-	elif Globalvar.scoopedCOFFEE:
+	elif Globalvar.ScoopedFlavor == "Coffee":
 		frame = 20
 		visible = true
-	elif Globalvar.scoopedBP:
+	elif Globalvar.ScoopedFlavor == "Butter Pecan":
 		frame = 21
 		visible = true
-	elif Globalvar.scoopedBING:
+	elif Globalvar.ScoopedFlavor == "Blissful Bing Cherry":
 		frame = 22
 		visible = true
-	elif Globalvar.scoopedUBE:
+	elif Globalvar.ScoopedFlavor == "U-Be-Be-Baby":
 		frame = 23
 		visible = true
 	else:
