@@ -56,7 +56,7 @@ func _process(delta: float) -> void:
 	elif Input.is_action_just_pressed("Interact") and Scoopable and CupsConesReachable:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://cups_cones.tscn")
-	elif Input.is_action_just_pressed("Interact") and Scoopable and Orderable:
+	if Scoopable and Orderable:
 		if canDeliverOrder:
 			Globalvar.deliveringOrder = true
 		else:
@@ -144,7 +144,6 @@ func _on_exhaustion_timeout() -> void:
 
 
 func _on_customer_correct_order() -> void:
-	await get_tree().create_timer(3.01).timeout
 	HasCone = false
 	HasScoop = false
 	canDeliverOrder = false
