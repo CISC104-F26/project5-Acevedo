@@ -43,6 +43,7 @@
 [ext_resource type="Texture2D" uid="uid://8chp5d050xo" path="res://Assets/UBEscoop-32x.png" id="41_md87r"]
 [ext_resource type="Script" uid="uid://wk7wgmtd58le" path="res://flavor_display.gd" id="42_047cl"]
 [ext_resource type="Script" uid="uid://ca2kaaqsexmqv" path="res://customer.gd" id="43_3cqky"]
+[ext_resource type="Script" uid="uid://dahtf6owajuxq" path="res://score.gd" id="44_bj7hs"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0fbbt"]
 animations = [{
@@ -369,6 +370,17 @@ offset_bottom = 1709.9999
 theme_override_font_sizes/normal_font_size = 180
 theme_override_styles/normal = SubResource("StyleBoxFlat_mxyc4")
 
+[node name="Score" type="Label" parent="." unique_id=2121914739]
+offset_left = 1427.0
+offset_top = 4.0
+offset_right = 1674.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 32
+text = "Score: 0"
+horizontal_alignment = 2
+script = ExtResource("44_bj7hs")
+
+[connection signal="GameEnd" from="PlayerCharacter" to="PlayerCharacter" method="_on_game_end"]
 [connection signal="timeout" from="PlayerCharacter/Exhaustion" to="PlayerCharacter" method="_on_exhaustion_timeout"]
 [connection signal="body_entered" from="ScoopCabinet1" to="PlayerCharacter" method="_on_scoop_cabinet_1_body_entered"]
 [connection signal="body_exited" from="ScoopCabinet1" to="PlayerCharacter" method="_on_scoop_cabinet_1_body_exited"]
@@ -382,3 +394,8 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_mxyc4")
 [connection signal="body_exited" from="CupsConesArea" to="PlayerCharacter" method="_on_cups_cones_area_body_exited"]
 [connection signal="body_entered" from="OrderArea" to="PlayerCharacter" method="_on_order_area_body_entered"]
 [connection signal="body_exited" from="OrderArea" to="PlayerCharacter" method="_on_order_area_body_exited"]
+[connection signal="CorrectOrder" from="Customer" to="PlayerCharacter" method="_on_customer_correct_order"]
+[connection signal="CorrectOrder" from="Customer" to="ConeDisplay" method="_on_customer_correct_order"]
+[connection signal="CorrectOrder" from="Customer" to="FlavorDisplay" method="_on_customer_correct_order"]
+[connection signal="CorrectOrder" from="Customer" to="Score" method="_on_customer_correct_order"]
+[connection signal="IncorrectOrder" from="Customer" to="PlayerCharacter" method="_on_customer_incorrect_order"]

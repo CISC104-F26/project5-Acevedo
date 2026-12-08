@@ -1,6 +1,10 @@
 extends AnimatedSprite2D
 var DesiredFlavor
 var DesiredCone
+var CheckOrder = false
+var ShowDialog = false
+signal CorrectOrder
+signal IncorrectOrder
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -71,17 +75,31 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Globalvar.takingOrder:
+		ShowDialog = true
 		$Dialog.text = "Hello. I'd like a scoop of " + DesiredFlavor + " in " + DesiredCone + "."
 		$Dialog.visible = true
 	elif Globalvar.deliveringOrder:
+		ShowDialog = true
 		if Globalvar.ScoopedFlavor == DesiredFlavor and Globalvar.Cone == DesiredCone:
-			$Dialog.text = "Yay!"
+			$Dialog.text = "Thank you!"
 			$Dialog.visible = true
+			await get_tree().create_timer(3.00).timeout
+			ShowDialog = false
 		else: 
-			$Dialog.text = "Noooo!"
-			$Dialog.visible = true
-	else: 
-		$Dialog.visible = false
+			if ShowDialog:
+				$Dialog.text = "This isn't what I ordered."
+				$Dialog.visible = true
+	else: pass
+	if ShowDialog: $Dialog.visible = true
+	else: $Dialog.visible = false
 	if Input.is_action_just_pressed("Interact") and Globalvar.takingOrder:
-		await get_tree().create_timer(3.00).timeout
 		Globalvar.takingOrder = false
+		await get_tree().create_timer(3.00).timeout
+		ShowDialog = false
+	if Input.is_action_just_pressed("Interact") and Globalvar.deliveringOrder:
+		CheckOrder = true
+		if CheckOrder: CorrectOrder.emit()
+		CheckOrder = false
+		Globalvar.deliveringOrder = false
+		await get_tree().create_timer(3.00).timeout
+		ShowDialog = false

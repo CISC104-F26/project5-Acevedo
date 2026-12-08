@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameClock="*uid://be13bgx8wphlw"
 Globalvar="*uid://brdr4uwn3qcna"
+Score="*uid://ussiwqr0o4my"
 
 [display]
 

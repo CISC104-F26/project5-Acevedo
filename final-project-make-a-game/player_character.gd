@@ -10,7 +10,8 @@ var Scoopable = false
 var HasScoop = false
 var HasCone = false
 var canDeliverOrder = false
-const SPEED = 10000.0
+const SPEED = 200
+signal GameEnd
 
 func _ready() -> void:
 	if Globalvar.savedposition:
@@ -38,7 +39,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = 1
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-	velocity = velocity.normalized() * SPEED * delta
+	velocity = velocity.normalized() * SPEED
 	move_and_slide()
 
 func _process(delta: float) -> void:
@@ -140,3 +141,32 @@ func _on_order_area_body_exited(body: player) -> void:
 
 func _on_exhaustion_timeout() -> void:
 	Scoopable = true
+
+
+func _on_customer_correct_order() -> void:
+	await get_tree().create_timer(3.01).timeout
+	HasCone = false
+	HasScoop = false
+	canDeliverOrder = false
+	Globalvar.ScoopedFlavor = "None"
+	Globalvar.Cone = "None"
+
+
+func _on_customer_incorrect_order() -> void:
+	await get_tree().create_timer(3.01).timeout
+	GameEnd.emit()
+
+func _on_game_end() -> void:
+	Globalvar.savedposition = Vector2(1300.0,830.0)
+	Globalvar.ScoopedFlavor = "None"
+	Globalvar.Cone = "None"
+	Globalvar.takingOrder = false
+	Globalvar.deliveringOrder = false
+	Globalvar.hasWaffle = false
+	Globalvar.hasSugar = false
+	Globalvar.hasCake = false
+	Globalvar.hasSm = false
+	Globalvar.hasMed = false
+	Globalvar.hasLg = false
+	$"../Score".score = 0
+	get_tree().change_scene_to_file("res://game_over.tscn")
