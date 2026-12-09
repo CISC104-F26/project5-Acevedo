@@ -44,16 +44,16 @@ func _physics_process(delta: float) -> void:
 
 func _process(delta: float) -> void:
 	if HasScoop and HasCone: canDeliverOrder = true
-	if Input.is_action_just_pressed("Interact") and Scoopable and Cab1Scoopable:
+	if Input.is_action_just_pressed("Interact") and Scoopable and Cab1Scoopable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://scoop_1.tscn")
-	elif Input.is_action_just_pressed("Interact") and Scoopable and Cab2Scoopable:
+	elif Input.is_action_just_pressed("Interact") and Scoopable and Cab2Scoopable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://scoop_2.tscn")
-	elif Input.is_action_just_pressed("Interact") and Scoopable and Cab3Scoopable:
+	elif Input.is_action_just_pressed("Interact") and Scoopable and Cab3Scoopable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://scoop_3.tscn")
-	elif Input.is_action_just_pressed("Interact") and Scoopable and CupsConesReachable:
+	elif Input.is_action_just_pressed("Interact") and Scoopable and CupsConesReachable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://cups_cones.tscn")
 	if Scoopable and Orderable:

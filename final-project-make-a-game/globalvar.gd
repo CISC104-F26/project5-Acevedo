@@ -1,10 +1,13 @@
 extends Node
 
 var savedposition
+var savedcustomerframe
+var score = 0
 var DesiredFlavorInt = 0
 var DesiredConeInt = 0
 var ScoopedFlavor = "None"
 var Cone = "None"
+var OrderComplete = false
 var takingOrder = false
 var deliveringOrder = false
 var scoopingVAN = false

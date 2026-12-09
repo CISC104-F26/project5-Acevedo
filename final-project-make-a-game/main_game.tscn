@@ -397,5 +397,6 @@ script = ExtResource("44_bj7hs")
 [connection signal="CorrectOrder" from="Customer" to="PlayerCharacter" method="_on_customer_correct_order"]
 [connection signal="CorrectOrder" from="Customer" to="ConeDisplay" method="_on_customer_correct_order"]
 [connection signal="CorrectOrder" from="Customer" to="FlavorDisplay" method="_on_customer_correct_order"]
+[connection signal="CorrectOrder" from="Customer" to="Customer" method="_on_correct_order"]
 [connection signal="CorrectOrder" from="Customer" to="Score" method="_on_customer_correct_order"]
 [connection signal="IncorrectOrder" from="Customer" to="PlayerCharacter" method="_on_customer_incorrect_order"]
