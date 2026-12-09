@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://ch1e0hx83ryw3"]
 
+[ext_resource type="Texture2D" uid="uid://bjgytejviwph1" path="res://Assets/VANTub-32x.png" id="1_yxx3c"]
+[ext_resource type="Script" uid="uid://ccax8gobv07ty" path="res://start_game.gd" id="2_ccer4"]
+[ext_resource type="Texture2D" uid="uid://sj13trq6x0e1" path="res://Assets/CHOCTub-32x.png" id="3_8u835"]
+[ext_resource type="Script" uid="uid://bv1nl4chdban2" path="res://quit.gd" id="4_ftari"]
+
 [node name="GameOver" type="Control" unique_id=968505547]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +12,45 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="StartGame" type="Button" parent="." unique_id=955892564]
+layout_mode = 0
+offset_left = 626.5
+offset_top = 260.0
+offset_right = 1594.5
+offset_bottom = 908.0
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.22670722, 0.22670752, 0.22670802, 1)
+theme_override_font_sizes/font_size = 64
+text = "Try Again"
+icon = ExtResource("1_yxx3c")
+icon_alignment = 1
+script = ExtResource("2_ccer4")
+
+[node name="Quit" type="Button" parent="." unique_id=845936220]
+layout_mode = 0
+offset_left = 626.5
+offset_top = 600.0
+offset_right = 1594.5
+offset_bottom = 1248.0
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_hover_color = Color(0.73467976, 0.7346799, 0.73468065, 1)
+theme_override_font_sizes/font_size = 64
+text = "Quit"
+icon = ExtResource("3_8u835")
+icon_alignment = 1
+script = ExtResource("4_ftari")
+
+[node name="Label" type="Label" parent="." unique_id=330008296]
+layout_mode = 0
+offset_left = 445.0
+offset_top = 39.0
+offset_right = 1300.0
+offset_bottom = 244.0
+theme_override_font_sizes/font_size = 150
+text = "Game Over!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="StartGame" to="StartGame" method="_on_pressed"]
+[connection signal="pressed" from="Quit" to="Quit" method="_on_pressed"]
