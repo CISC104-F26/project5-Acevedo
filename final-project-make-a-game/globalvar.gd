@@ -1,5 +1,7 @@
 extends Node
 
+var gamecomplete = false
+var gameover = false
 var savedposition
 var savedcustomerframe
 var score = 0

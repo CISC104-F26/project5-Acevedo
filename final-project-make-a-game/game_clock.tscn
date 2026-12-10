@@ -4,6 +4,7 @@
 
 [node name="GameClock" type="Timer" unique_id=177814370]
 wait_time = 240.0
+one_shot = true
 script = ExtResource("1_fnpis")
 
 [connection signal="timeout" from="." to="." method="_on_timeout"]

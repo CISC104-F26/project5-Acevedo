@@ -10,8 +10,10 @@ var Scoopable = false
 var HasScoop = false
 var HasCone = false
 var canDeliverOrder = false
+var finished = false
 const SPEED = 200
 signal GameEnd
+signal GameComplete
 
 func _ready() -> void:
 	if Globalvar.savedposition:
@@ -43,6 +45,9 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _process(delta: float) -> void:
+	if Globalvar.gamecomplete and not finished:
+		GameComplete.emit()
+		finished = true
 	if HasScoop and HasCone: canDeliverOrder = true
 	if Input.is_action_just_pressed("Interact") and Scoopable and Cab1Scoopable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
@@ -156,6 +161,8 @@ func _on_customer_incorrect_order() -> void:
 	GameEnd.emit()
 
 func _on_game_end() -> void:
+	GameClock.stop()
+	Globalvar.gameover = true
 	Globalvar.savedposition = Vector2(1300.0,830.0)
 	Globalvar.ScoopedFlavor = "None"
 	Globalvar.Cone = "None"
@@ -168,4 +175,23 @@ func _on_game_end() -> void:
 	Globalvar.hasMed = false
 	Globalvar.hasLg = false
 	$"../Score".score = 0
+	get_tree().change_scene_to_file("res://game_over.tscn")
+
+
+func _on_game_complete() -> void:
+	GameClock.stop()
+	Globalvar.savedposition = Vector2(1300.0,830.0)
+	Globalvar.ScoopedFlavor = "None"
+	Globalvar.Cone = "None"
+	Globalvar.takingOrder = false
+	Globalvar.deliveringOrder = false
+	Globalvar.OrderComplete = false
+	Globalvar.hasWaffle = false
+	Globalvar.hasSugar = false
+	Globalvar.hasCake = false
+	Globalvar.hasSm = false
+	Globalvar.hasMed = false
+	Globalvar.hasLg = false
+	$"../Customer".ShowDialog = false
+	$"../Customer".CheckOrder = false
 	get_tree().change_scene_to_file("res://game_over.tscn")

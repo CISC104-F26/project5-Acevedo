@@ -44,6 +44,8 @@
 [ext_resource type="Script" uid="uid://wk7wgmtd58le" path="res://flavor_display.gd" id="42_047cl"]
 [ext_resource type="Script" uid="uid://ca2kaaqsexmqv" path="res://customer.gd" id="43_3cqky"]
 [ext_resource type="Script" uid="uid://dahtf6owajuxq" path="res://score.gd" id="44_bj7hs"]
+[ext_resource type="Texture2D" uid="uid://dqlo1qc7gk7vw" path="res://Assets/BHTprog-32x.png" id="45_0etra"]
+[ext_resource type="Script" uid="uid://br77plabri3u" path="res://hourglass.gd" id="46_wktgk"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0fbbt"]
 animations = [{
@@ -380,6 +382,18 @@ text = "Score: 0"
 horizontal_alignment = 2
 script = ExtResource("44_bj7hs")
 
+[node name="Hourglass" type="TextureProgressBar" parent="." unique_id=751124174]
+offset_left = 1310.9999
+offset_top = 47.999996
+offset_right = 3103.0
+offset_bottom = 208.0
+scale = Vector2(0.2, 0.2)
+max_value = 240.0
+fill_mode = 1
+texture_progress = ExtResource("45_0etra")
+script = ExtResource("46_wktgk")
+
+[connection signal="GameComplete" from="PlayerCharacter" to="PlayerCharacter" method="_on_game_complete"]
 [connection signal="GameEnd" from="PlayerCharacter" to="PlayerCharacter" method="_on_game_end"]
 [connection signal="timeout" from="PlayerCharacter/Exhaustion" to="PlayerCharacter" method="_on_exhaustion_timeout"]
 [connection signal="body_entered" from="ScoopCabinet1" to="PlayerCharacter" method="_on_scoop_cabinet_1_body_entered"]

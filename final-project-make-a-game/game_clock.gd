@@ -12,4 +12,5 @@ func _process(delta: float) -> void:
 
 
 func _on_timeout() -> void:
-	pass # Replace with function body.
+	Globalvar.gamecomplete = true
+	print("Time's up!")
