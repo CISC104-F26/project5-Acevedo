@@ -1,0 +1,416 @@
+[gd_scene format=3 uid="uid://csn41qfk33fa2"]
+
+[ext_resource type="Texture2D" uid="uid://bhdlk8px677wh" path="res://Assets/VANbox-32x.png" id="1_ibw00"]
+[ext_resource type="Script" uid="uid://dw812i5n35o3u" path="res://van_box.gd" id="1_tvtye"]
+[ext_resource type="Texture2D" uid="uid://gtmo1vcy48g" path="res://Assets/CHOCbox-32x.png" id="2_d1njl"]
+[ext_resource type="Texture2D" uid="uid://dlxdu216fxcbe" path="res://Assets/FLUFFbox-32x.png" id="3_2gns1"]
+[ext_resource type="Script" uid="uid://cbf1jj0towgbk" path="res://choc_box.gd" id="3_f8prr"]
+[ext_resource type="Texture2D" uid="uid://cec53b8xegvu" path="res://Assets/RCbox-32x.png" id="4_anmbd"]
+[ext_resource type="Script" uid="uid://bm6u8rpajm3di" path="res://fluff_box.gd" id="5_f8prr"]
+[ext_resource type="Texture2D" uid="uid://b0geu8rhhwa0k" path="res://Assets/MUDbox-32x.png" id="5_rfo3m"]
+[ext_resource type="Texture2D" uid="uid://bxe1noty28eax" path="res://Assets/BHTbox-32x.png" id="6_hr1rh"]
+[ext_resource type="Script" uid="uid://bn5xvl45fip8i" path="res://rc_box.gd" id="7_px8sa"]
+[ext_resource type="Texture2D" uid="uid://bq8heus83pevt" path="res://Assets/1923box-32x.png" id="7_v38nj"]
+[ext_resource type="Texture2D" uid="uid://ltddvcki2qin" path="res://Assets/PCLbox-32x.png" id="8_vuatu"]
+[ext_resource type="Script" uid="uid://d3l6guivnl01k" path="res://mud_box.gd" id="9_ep2o1"]
+[ext_resource type="Script" uid="uid://c04w2k6mfulr7" path="res://bht_box.gd" id="11_3lk73"]
+[ext_resource type="Texture2D" uid="uid://blaeaiyltvqer" path="res://Assets/GMAbox-32x.png" id="11_px8sa"]
+[ext_resource type="Texture2D" uid="uid://c7ibg42p50bsk" path="res://Assets/MCCbox-32x.png" id="12_ep2o1"]
+[ext_resource type="Texture2D" uid="uid://cs83irm0fgn01" path="res://Assets/MNCbox-32x.png" id="13_3lk73"]
+[ext_resource type="Script" uid="uid://c8hqv3bx2cybr" path="res://nine_box.gd" id="13_ibjk8"]
+[ext_resource type="Texture2D" uid="uid://c70twwimhxk2u" path="res://Assets/PGTbox-32x.png" id="14_ibjk8"]
+[ext_resource type="Script" uid="uid://bbif664kgbjxp" path="res://pcl_box.gd" id="15_11swn"]
+[ext_resource type="Texture2D" uid="uid://c3chnu2ngy4of" path="res://Assets/ANbox-32x.png" id="15_b0o3v"]
+[ext_resource type="Texture2D" uid="uid://dpp8bnhrpi1gh" path="res://Assets/CNCbox-32x.png" id="16_11swn"]
+[ext_resource type="Script" uid="uid://rdj2yg5ow5a6" path="res://gma_box.gd" id="17_4fbru"]
+[ext_resource type="Texture2D" uid="uid://b8nxnkftl51n6" path="res://Assets/NOMbox-32x.png" id="17_awfxy"]
+[ext_resource type="Texture2D" uid="uid://dit57p5u67ht2" path="res://Assets/TONAbox-32x.png" id="18_4fbru"]
+[ext_resource type="Script" uid="uid://cucj76qbfgpjy" path="res://mcc_box.gd" id="19_4t5f5"]
+[ext_resource type="Texture2D" uid="uid://bxggplmpul0ly" path="res://Assets/CDDbox-32x.png" id="19_n2wms"]
+[ext_resource type="Texture2D" uid="uid://dmi17cfxebnst" path="res://Assets/PEACHbox-32x.png" id="20_4t5f5"]
+[ext_resource type="Script" uid="uid://nbaaat5fqtjk" path="res://mnc_box.gd" id="21_4fbru"]
+[ext_resource type="Texture2D" uid="uid://5xvf4jd3oqc8" path="res://Assets/BRbox-32x.png" id="21_hadg7"]
+[ext_resource type="Texture2D" uid="uid://d4nejfw2bpqil" path="res://Assets/STRAWbox-32x.png" id="22_vs6sx"]
+[ext_resource type="Texture2D" uid="uid://c4763ahe43oeq" path="res://Assets/COFFEEbox-32x.png" id="23_h0d6p"]
+[ext_resource type="Script" uid="uid://bvduy0famm17g" path="res://pgt_box.gd" id="23_n2wms"]
+[ext_resource type="Texture2D" uid="uid://b4d113rlsx0p7" path="res://Assets/BPbox-32x.png" id="24_fhebi"]
+[ext_resource type="Script" uid="uid://bmkqy7k762sag" path="res://an_box.gd" id="25_4t5f5"]
+[ext_resource type="Texture2D" uid="uid://cmyp4u8uotbj0" path="res://Assets/BINGbox-32x.png" id="25_kowf0"]
+[ext_resource type="Texture2D" uid="uid://bn7n3e2pnnenr" path="res://Assets/UBEbox-32x.png" id="26_1b24e"]
+[ext_resource type="Script" uid="uid://cjsbfvhha4xg5" path="res://cnc_box.gd" id="27_hadg7"]
+[ext_resource type="Script" uid="uid://chu7nqqjamcjg" path="res://nom_box.gd" id="29_vs6sx"]
+[ext_resource type="Script" uid="uid://b61fli1d4a0fd" path="res://tona_box.gd" id="31_h0d6p"]
+[ext_resource type="Script" uid="uid://c5jchqyhghthw" path="res://cdd_box.gd" id="33_fhebi"]
+[ext_resource type="Script" uid="uid://4vqqunc0mc7s" path="res://peach_box.gd" id="35_kowf0"]
+[ext_resource type="Script" uid="uid://yeak4k1yn8wv" path="res://br_box.gd" id="37_1b24e"]
+[ext_resource type="Script" uid="uid://c1xl0mtbuphbv" path="res://straw_box.gd" id="39_hu513"]
+[ext_resource type="Script" uid="uid://dm45wwkdu3l4a" path="res://coffee_box.gd" id="41_oe35h"]
+[ext_resource type="Script" uid="uid://dyxivxht1f746" path="res://bp_box.gd" id="43_kp5qf"]
+[ext_resource type="Script" uid="uid://qtiyorjmyknu" path="res://bing_box.gd" id="45_kp5qf"]
+[ext_resource type="Script" uid="uid://c108pused57py" path="res://ube_box.gd" id="47_0kgba"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rfo3m"]
+size = Vector2(10.222221, 16.086956)
+
+[node name="Restockeria" type="Node2D" unique_id=620574883]
+
+[node name="VANbox" type="Area2D" parent="." unique_id=2011884504]
+position = Vector2(120, 150)
+script = ExtResource("1_tvtye")
+
+[node name="VANboxSprite" type="Sprite2D" parent="VANbox" unique_id=1156246338]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_ibw00")
+
+[node name="VANboxColl" type="CollisionShape2D" parent="VANbox" unique_id=685361798]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="CHOCbox" type="Area2D" parent="." unique_id=1189152645]
+position = Vector2(315, 150)
+script = ExtResource("3_f8prr")
+
+[node name="CHOCboxSprite" type="Sprite2D" parent="CHOCbox" unique_id=1145781020]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_d1njl")
+
+[node name="CHOCboxColl" type="CollisionShape2D" parent="CHOCbox" unique_id=528906392]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="FLUFFbox" type="Area2D" parent="." unique_id=224255922]
+position = Vector2(510, 150)
+script = ExtResource("5_f8prr")
+
+[node name="FLUFFboxSprite" type="Sprite2D" parent="FLUFFbox" unique_id=26774422]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_2gns1")
+
+[node name="FLUFFboxColl" type="CollisionShape2D" parent="FLUFFbox" unique_id=2058515990]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="RCbox" type="Area2D" parent="." unique_id=598447981]
+position = Vector2(705, 150)
+script = ExtResource("7_px8sa")
+
+[node name="RCboxSprite" type="Sprite2D" parent="RCbox" unique_id=361382617]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("4_anmbd")
+
+[node name="RCboxColl" type="CollisionShape2D" parent="RCbox" unique_id=2132780168]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="MUDbox" type="Area2D" parent="." unique_id=312433002]
+position = Vector2(900, 150)
+script = ExtResource("9_ep2o1")
+
+[node name="MUDboxSprite" type="Sprite2D" parent="MUDbox" unique_id=324457639]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_rfo3m")
+
+[node name="MUDboxColl" type="CollisionShape2D" parent="MUDbox" unique_id=314992979]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="BHTbox" type="Area2D" parent="." unique_id=765855784]
+position = Vector2(1095, 150)
+script = ExtResource("11_3lk73")
+
+[node name="BHTboxSprite" type="Sprite2D" parent="BHTbox" unique_id=952958261]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("6_hr1rh")
+
+[node name="BHTboxColl" type="CollisionShape2D" parent="BHTbox" unique_id=768811571]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="NINEbox" type="Area2D" parent="." unique_id=937405052]
+position = Vector2(1290, 150)
+script = ExtResource("13_ibjk8")
+
+[node name="NINEboxSprite" type="Sprite2D" parent="NINEbox" unique_id=1543941332]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("7_v38nj")
+
+[node name="NINEboxColl" type="CollisionShape2D" parent="NINEbox" unique_id=1892601377]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="PCLbox" type="Area2D" parent="." unique_id=1349903794]
+position = Vector2(1485, 150)
+script = ExtResource("15_11swn")
+
+[node name="PCLboxSprite" type="Sprite2D" parent="PCLbox" unique_id=140611762]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("8_vuatu")
+
+[node name="PCLboxColl" type="CollisionShape2D" parent="PCLbox" unique_id=2360945]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="GMAbox" type="Area2D" parent="." unique_id=19561710]
+position = Vector2(120, 450)
+script = ExtResource("17_4fbru")
+
+[node name="GMAboxSprite" type="Sprite2D" parent="GMAbox" unique_id=1491044664]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("11_px8sa")
+
+[node name="GMAboxColl" type="CollisionShape2D" parent="GMAbox" unique_id=564151979]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="MCCbox" type="Area2D" parent="." unique_id=1373351789]
+position = Vector2(315, 450)
+script = ExtResource("19_4t5f5")
+
+[node name="MCCboxSprite" type="Sprite2D" parent="MCCbox" unique_id=744913089]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("12_ep2o1")
+
+[node name="MCCboxColl" type="CollisionShape2D" parent="MCCbox" unique_id=1647449805]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="MNCbox" type="Area2D" parent="." unique_id=1154956550]
+position = Vector2(510, 450)
+script = ExtResource("21_4fbru")
+
+[node name="MNCboxSprite" type="Sprite2D" parent="MNCbox" unique_id=1902703662]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_3lk73")
+
+[node name="MNCboxColl" type="CollisionShape2D" parent="MNCbox" unique_id=1969326446]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="PGTbox" type="Area2D" parent="." unique_id=1723222663]
+position = Vector2(705, 450)
+script = ExtResource("23_n2wms")
+
+[node name="PGTboxSprite" type="Sprite2D" parent="PGTbox" unique_id=524354576]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_ibjk8")
+
+[node name="PGTboxColl" type="CollisionShape2D" parent="PGTbox" unique_id=1345117965]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="ANbox" type="Area2D" parent="." unique_id=105935447]
+position = Vector2(900, 450)
+script = ExtResource("25_4t5f5")
+
+[node name="ANboxSprite" type="Sprite2D" parent="ANbox" unique_id=564682467]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("15_b0o3v")
+
+[node name="ANboxColl" type="CollisionShape2D" parent="ANbox" unique_id=1305424904]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="CNCbox" type="Area2D" parent="." unique_id=500549405]
+position = Vector2(1095, 450)
+script = ExtResource("27_hadg7")
+
+[node name="CNCboxSprite" type="Sprite2D" parent="CNCbox" unique_id=76933974]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("16_11swn")
+
+[node name="CNCboxColl" type="CollisionShape2D" parent="CNCbox" unique_id=77090282]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="NOMbox" type="Area2D" parent="." unique_id=128098976]
+position = Vector2(1290, 450)
+script = ExtResource("29_vs6sx")
+
+[node name="NOMboxSprite" type="Sprite2D" parent="NOMbox" unique_id=1122436431]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("17_awfxy")
+
+[node name="NOMboxColl" type="CollisionShape2D" parent="NOMbox" unique_id=910983953]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="TONAbox" type="Area2D" parent="." unique_id=1693541211]
+position = Vector2(1485, 450)
+script = ExtResource("31_h0d6p")
+
+[node name="TONAboxSprite" type="Sprite2D" parent="TONAbox" unique_id=261267087]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("18_4fbru")
+
+[node name="TONAboxColl" type="CollisionShape2D" parent="TONAbox" unique_id=1759031596]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="CDDbox" type="Area2D" parent="." unique_id=477200754]
+position = Vector2(120, 750)
+script = ExtResource("33_fhebi")
+
+[node name="CDDboxSprite" type="Sprite2D" parent="CDDbox" unique_id=749429395]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("19_n2wms")
+
+[node name="CDDboxColl" type="CollisionShape2D" parent="CDDbox" unique_id=2079286642]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="PEACHbox" type="Area2D" parent="." unique_id=1778000253]
+position = Vector2(315, 750)
+script = ExtResource("35_kowf0")
+
+[node name="PEACHboxSprite" type="Sprite2D" parent="PEACHbox" unique_id=1689198661]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("20_4t5f5")
+
+[node name="PEACHboxColl" type="CollisionShape2D" parent="PEACHbox" unique_id=159038528]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="BRbox" type="Area2D" parent="." unique_id=1503645322]
+position = Vector2(510, 750)
+script = ExtResource("37_1b24e")
+
+[node name="BRboxSprite" type="Sprite2D" parent="BRbox" unique_id=1026417520]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("21_hadg7")
+
+[node name="BRboxColl" type="CollisionShape2D" parent="BRbox" unique_id=1320354959]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="STRAWbox" type="Area2D" parent="." unique_id=1921158134]
+position = Vector2(705, 750)
+script = ExtResource("39_hu513")
+
+[node name="STRAWboxSprite" type="Sprite2D" parent="STRAWbox" unique_id=711275302]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("22_vs6sx")
+
+[node name="STRAWboxColl" type="CollisionShape2D" parent="STRAWbox" unique_id=1748805652]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="COFFEEbox" type="Area2D" parent="." unique_id=1499076073]
+position = Vector2(900, 750)
+script = ExtResource("41_oe35h")
+
+[node name="COFFEEboxSprite" type="Sprite2D" parent="COFFEEbox" unique_id=591341117]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("23_h0d6p")
+
+[node name="COFFEEboxColl" type="CollisionShape2D" parent="COFFEEbox" unique_id=2012829843]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="BPbox" type="Area2D" parent="." unique_id=175743402]
+position = Vector2(1095, 750)
+script = ExtResource("43_kp5qf")
+
+[node name="BPboxSprite" type="Sprite2D" parent="BPbox" unique_id=2036818923]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("24_fhebi")
+
+[node name="BPboxColl" type="CollisionShape2D" parent="BPbox" unique_id=194875077]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="BINGbox" type="Area2D" parent="." unique_id=1755872119]
+position = Vector2(1290, 750)
+script = ExtResource("45_kp5qf")
+
+[node name="BINGboxSprite" type="Sprite2D" parent="BINGbox" unique_id=2092494169]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("25_kowf0")
+
+[node name="BINGboxColl" type="CollisionShape2D" parent="BINGbox" unique_id=1101053793]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[node name="UBEbox" type="Area2D" parent="." unique_id=1703809571]
+position = Vector2(1485, 750)
+script = ExtResource("47_0kgba")
+
+[node name="UBEboxSprite" type="Sprite2D" parent="UBEbox" unique_id=520967309]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("26_1b24e")
+
+[node name="UBEboxColl" type="CollisionShape2D" parent="UBEbox" unique_id=984887827]
+position = Vector2(0, -0.5)
+scale = Vector2(18, 11.5)
+shape = SubResource("RectangleShape2D_rfo3m")
+
+[connection signal="mouse_entered" from="VANbox" to="VANbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VANbox" to="VANbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="CHOCbox" to="CHOCbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CHOCbox" to="CHOCbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="FLUFFbox" to="FLUFFbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="FLUFFbox" to="FLUFFbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="RCbox" to="RCbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="RCbox" to="RCbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="MUDbox" to="MUDbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="MUDbox" to="MUDbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="BHTbox" to="BHTbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="BHTbox" to="BHTbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="NINEbox" to="NINEbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="NINEbox" to="NINEbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="PCLbox" to="PCLbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="PCLbox" to="PCLbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="GMAbox" to="GMAbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="GMAbox" to="GMAbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="MCCbox" to="MCCbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="MCCbox" to="MCCbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="MNCbox" to="MNCbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="MNCbox" to="MNCbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="PGTbox" to="PGTbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="PGTbox" to="PGTbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="ANbox" to="ANbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ANbox" to="ANbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="CNCbox" to="CNCbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CNCbox" to="CNCbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="NOMbox" to="NOMbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="NOMbox" to="NOMbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="TONAbox" to="TONAbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TONAbox" to="TONAbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="CDDbox" to="CDDbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CDDbox" to="CDDbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="PEACHbox" to="PEACHbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="PEACHbox" to="PEACHbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="BRbox" to="BRbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="BRbox" to="BRbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="STRAWbox" to="STRAWbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="STRAWbox" to="STRAWbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="COFFEEbox" to="COFFEEbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="COFFEEbox" to="COFFEEbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="BPbox" to="BPbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="BPbox" to="BPbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="BINGbox" to="BINGbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="BINGbox" to="BINGbox" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="UBEbox" to="UBEbox" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="UBEbox" to="UBEbox" method="_on_mouse_exited"]

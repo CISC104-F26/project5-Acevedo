@@ -11,7 +11,7 @@ var HasScoop = false
 var HasCone = false
 var canDeliverOrder = false
 var finished = false
-const SPEED = 200
+var SPEED = 200
 signal GameEnd
 signal GameComplete
 
@@ -27,6 +27,10 @@ func _ready() -> void:
 	if Globalvar.DesiredFlavorInt == 0 and Globalvar.DesiredConeInt == 0:
 		Globalvar.DesiredFlavorInt = randi_range(1,24)
 		Globalvar.DesiredConeInt = randi_range(1,6)
+	if Globalvar.burdened:
+		SPEED = 100
+		$CharacterSprite.frame = 1
+	else: SPEED = 200
 
 func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("move_up"):
@@ -61,6 +65,9 @@ func _process(delta: float) -> void:
 	elif Input.is_action_just_pressed("Interact") and Scoopable and CupsConesReachable and not Globalvar.OrderComplete:
 		Globalvar.savedposition = position
 		get_tree().change_scene_to_file("res://cups_cones.tscn")
+	elif Input.is_action_just_pressed("Interact") and Scoopable and Restockable and not Globalvar.OrderComplete:
+		Globalvar.savedposition = position
+		get_tree().change_scene_to_file("res://restockeria.tscn")
 	if Scoopable and Orderable:
 		if canDeliverOrder:
 			Globalvar.deliveringOrder = true

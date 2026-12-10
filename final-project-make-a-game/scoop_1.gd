@@ -27,8 +27,48 @@ func _ready() -> void:
 	Globalvar.scoopedBP = false
 	Globalvar.scoopedBING = false
 	Globalvar.scoopedUBE = false
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	if Globalvar.VANbox:
+		Globalvar.VANstock = 2
+		Globalvar.VANbox = false
+		Globalvar.burdened = false
+		$VANtub.visible = true
+	if Globalvar.CHOCbox:
+		Globalvar.CHOCstock = 2
+		Globalvar.CHOCbox = false
+		Globalvar.burdened = false
+		$CHOCtub.visible = true
+	if Globalvar.FLUFFbox:
+		Globalvar.FLUFFstock = 2
+		Globalvar.FLUFFbox = false
+		Globalvar.burdened = false
+		$FLUFFtub.visible = true
+	if Globalvar.RCbox:
+		Globalvar.RCstock = 2
+		Globalvar.RCbox = false
+		Globalvar.burdened = false
+		$RCtub.visible = true
+	if Globalvar.MUDbox:
+		Globalvar.MUDstock = 2
+		Globalvar.MUDbox = false
+		Globalvar.burdened = false
+		$MUDtub.visible = true
+	if Globalvar.BHTbox:
+		Globalvar.BHTstock = 2
+		Globalvar.BHTbox = false
+		Globalvar.burdened = false
+		$BHTtub.visible = true
+	if Globalvar.NINEbox:
+		Globalvar.NINEstock = 2
+		Globalvar.NINEbox = false
+		Globalvar.burdened = false
+		$NINEtub.visible = true
+	if Globalvar.PCLbox:
+		Globalvar.PCLstock = 2
+		Globalvar.PCLbox = false
+		Globalvar.burdened = false
+		$PCLtub.visible = true
+	if Globalvar.GMAbox:
+		Globalvar.GMAstock = 2
+		Globalvar.GMAbox = false
+		Globalvar.burdened = false
+		$GMAtub.visible = true

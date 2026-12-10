@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bvkday2i422d4" path="res://Assets/MCCTub-32x.png" id="1_b7cb2"]
 [ext_resource type="Script" uid="uid://35ibww0gu1rs" path="res://scoop_2.gd" id="1_dxsyv"]
 [ext_resource type="Script" uid="uid://c0irdyt76xll6" path="res://mcc_tub.gd" id="1_vf73h"]
+[ext_resource type="Script" uid="uid://c65y8e0n46o30" path="res://test_return.gd" id="2_1wnyc"]
 [ext_resource type="Texture2D" uid="uid://c873av8caq4n0" path="res://Assets/MNCTub-32x.png" id="2_ydxl6"]
 [ext_resource type="Script" uid="uid://bi1m3kphtm2kn" path="res://mnc_tub.gd" id="3_gw66u"]
 [ext_resource type="Texture2D" uid="uid://du0e8trj44itp" path="res://Assets/PGTTub-32x.png" id="3_vf73h"]
@@ -22,6 +23,14 @@
 
 [node name="Scoop2" type="Node2D" unique_id=1540880311]
 script = ExtResource("1_dxsyv")
+
+[node name="TestReturn" type="Button" parent="." unique_id=1733456921]
+offset_left = 8.0
+offset_top = 880.0
+offset_right = 178.0
+offset_bottom = 954.0
+scale = Vector2(0.8, 0.8)
+script = ExtResource("2_1wnyc")
 
 [node name="MCCtub" type="Area2D" parent="." unique_id=501144491]
 position = Vector2(250, 150)
@@ -197,6 +206,7 @@ theme_override_font_sizes/font_size = 36
 text = "Cookie Dough Dynamite"
 horizontal_alignment = 1
 
+[connection signal="pressed" from="TestReturn" to="TestReturn" method="_on_pressed"]
 [connection signal="mouse_entered" from="MCCtub" to="MCCtub" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="MCCtub" to="MCCtub" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="MNCtub" to="MNCtub" method="_on_mouse_entered"]

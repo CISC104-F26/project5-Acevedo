@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bakfq8t7ygftf" path="res://Assets/Player-32x.png" id="3_5fp36"]
 [ext_resource type="Script" uid="uid://cx1x748fjsr48" path="res://scoop_cabinet_1.gd" id="4_4srsv"]
 [ext_resource type="Script" uid="uid://b2ec0ln0yk0be" path="res://exhaustion.gd" id="4_mf81u"]
+[ext_resource type="Texture2D" uid="uid://cbj1oqaxhj4v4" path="res://Assets/Playerbox-32x.png" id="4_wktgk"]
 [ext_resource type="Script" uid="uid://c8x4oe503t1k6" path="res://scoop_cabinet_2.gd" id="5_mf81u"]
 [ext_resource type="Script" uid="uid://c5g0q13ww2u42" path="res://scoop_cabinet_3.gd" id="6_02kkc"]
 [ext_resource type="Script" uid="uid://cax7mhmrr8fkr" path="res://restock_area.gd" id="7_aomqu"]
@@ -52,6 +53,9 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("3_5fp36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wktgk")
 }],
 "loop": 1,
 "name": &"default",
@@ -62,10 +66,16 @@ animations = [{
 size = Vector2(23.333328, 16.999992)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0fbbt"]
-size = Vector2(1680, 20)
+size = Vector2(1250, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yx7mw"]
 size = Vector2(20, 993)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t7rbq"]
+size = Vector2(23, 69.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_381ku"]
+size = Vector2(148, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i1o4x"]
 size = Vector2(1550, 49)
@@ -83,7 +93,7 @@ size = Vector2(50.5, 200)
 size = Vector2(125, 40)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1hl1u"]
-size = Vector2(100, 45)
+size = Vector2(100, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ht0ft"]
 size = Vector2(64, 40)
@@ -272,9 +282,21 @@ shape = SubResource("RectangleShape2D_0fbbt")
 position = Vector2(-10, 470)
 shape = SubResource("RectangleShape2D_yx7mw")
 
-[node name="BottomBorder" type="CollisionShape2D" parent="Impassable" unique_id=804522581]
-position = Vector2(840, 955)
+[node name="BottomLeftBorder" type="CollisionShape2D" parent="Impassable" unique_id=804522581]
+position = Vector2(625, 955)
 shape = SubResource("RectangleShape2D_0fbbt")
+
+[node name="LeftRestockBorder" type="CollisionShape2D" parent="Impassable" unique_id=755552053]
+position = Vector2(1238, 1000)
+shape = SubResource("RectangleShape2D_t7rbq")
+
+[node name="RightRestockBorder" type="CollisionShape2D" parent="Impassable" unique_id=1232496633]
+position = Vector2(1362, 1001)
+shape = SubResource("RectangleShape2D_t7rbq")
+
+[node name="BottomRestockBorder" type="CollisionShape2D" parent="Impassable" unique_id=68476375]
+position = Vector2(1299, 1046)
+shape = SubResource("RectangleShape2D_381ku")
 
 [node name="LeftBorder" type="CollisionShape2D" parent="Impassable" unique_id=745490194]
 position = Vector2(1690, 470)
@@ -299,6 +321,10 @@ shape = SubResource("RectangleShape2D_yj4cr")
 [node name="LeftCounter" type="CollisionShape2D" parent="Impassable" unique_id=740766029]
 position = Vector2(25.75, 797)
 shape = SubResource("RectangleShape2D_yj4cr")
+
+[node name="BottomRightBorder" type="CollisionShape2D" parent="Impassable" unique_id=1069589573]
+position = Vector2(1975, 956)
+shape = SubResource("RectangleShape2D_0fbbt")
 
 [node name="ScoopCabinet1" type="Area2D" parent="." unique_id=1294789397]
 script = ExtResource("4_4srsv")
@@ -328,7 +354,7 @@ shape = SubResource("RectangleShape2D_txvy8")
 script = ExtResource("7_aomqu")
 
 [node name="RestockColl" type="CollisionShape2D" parent="RestockArea" unique_id=636217158]
-position = Vector2(1300, 922.5)
+position = Vector2(1300, 910)
 shape = SubResource("RectangleShape2D_1hl1u")
 
 [node name="CupsConesArea" type="Area2D" parent="." unique_id=1391706644]

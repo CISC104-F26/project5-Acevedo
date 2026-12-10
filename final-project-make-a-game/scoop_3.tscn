@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dq08uaps7hl88" path="res://scoop_3.gd" id="1_2pm76"]
 [ext_resource type="Texture2D" uid="uid://0k2dnct8vd2j" path="res://Assets/PEACHTub-32x.png" id="1_4rhld"]
 [ext_resource type="Script" uid="uid://b4m3dv8tug1ui" path="res://peach_tub.gd" id="1_re77b"]
+[ext_resource type="Script" uid="uid://c65y8e0n46o30" path="res://test_return.gd" id="2_4qc84"]
 [ext_resource type="Texture2D" uid="uid://daiqgkngapian" path="res://Assets/BRTub-32x.png" id="2_q51ws"]
 [ext_resource type="Script" uid="uid://c2c18qpqv8g1s" path="res://br_tub.gd" id="3_0vqnd"]
 [ext_resource type="Texture2D" uid="uid://cvi4w08t5hxus" path="res://Assets/STRAWTub-32x.png" id="3_re77b"]
@@ -20,6 +21,14 @@
 
 [node name="Scoop3" type="Node2D" unique_id=1156393099]
 script = ExtResource("1_2pm76")
+
+[node name="TestReturn" type="Button" parent="." unique_id=1721771669]
+offset_left = 8.0
+offset_top = 880.0
+offset_right = 178.0
+offset_bottom = 954.0
+scale = Vector2(0.8, 0.8)
+script = ExtResource("2_4qc84")
 
 [node name="PEACHtub" type="Area2D" parent="." unique_id=1662646382]
 position = Vector2(250, 150)
@@ -175,6 +184,7 @@ theme_override_font_sizes/font_size = 36
 text = "U-Be-Be-Baby"
 horizontal_alignment = 1
 
+[connection signal="pressed" from="TestReturn" to="TestReturn" method="_on_pressed"]
 [connection signal="mouse_entered" from="PEACHtub" to="PEACHtub" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="PEACHtub" to="PEACHtub" method="_on_mouse_exited"]
 [connection signal="mouse_entered" from="BRtub" to="BRtub" method="_on_mouse_entered"]
